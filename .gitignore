@@ -1,0 +1,9 @@
+node_modules/
+.hs-cache/
+.hs-temp/
+.hsaccount
+hubspot.config.yml
+.env
+.DS_Store
+*.log
+dist/

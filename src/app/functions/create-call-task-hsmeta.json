@@ -1,0 +1,5 @@
+{
+  "uid": "create_call_task",
+  "type": "app-function",
+  "config": { "entrypoint": "/app/functions/createCallTask.js", "secretKeys": [] }
+}

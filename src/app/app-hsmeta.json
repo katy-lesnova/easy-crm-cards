@@ -1,0 +1,26 @@
+{
+  "uid": "easy_crm_cards_app",
+  "type": "app",
+  "config": {
+    "name": "Easy CRM Cards",
+    "description": "One card that answers three questions before a call.",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.deals.read",
+        "crm.objects.contacts.read",
+        "crm.objects.contacts.write",
+        "crm.objects.owners.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [],
+      "iframe": [],
+      "img": []
+    }
+  }
+}
